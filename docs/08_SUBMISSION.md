@@ -14,7 +14,7 @@
 | Internal submit target | 5 December 2026, 12:00 UTC |
 | Project name | **Bidline** |
 | Tagline | *Liquidations become global auctions. Borrowers keep the upside.* |
-| Repo | `https://github.com/{{ORG}}/bidline` |
+| Repo | `https://github.com/Marvy247/Bidline` |
 | Demo | `https://{{VERCEL_URL}}` |
 | Judge replay | `https://{{VERCEL_URL}}/judge` |
 | Video | `https://youtu.be/{{VIDEO_ID}}` |
@@ -494,7 +494,7 @@ ones are the remaining work.
 
 ### Repo
 
-- [ ] Public GitHub repo — the tree is committed (30 commits) but nothing is pushed yet.
+- [x] Public GitHub repo — `main`, 30 commits, no `.env` or keys in history.
 - [x] MIT license (`LICENSE`).
 - [x] `README.md` with the first-screen pitch, the `$277` claim and five screenshots.
 - [ ] `JUDGES.md` one-pager — §4 below is ready to save once the repo and demo URLs exist.
