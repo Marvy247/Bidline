@@ -117,7 +117,7 @@ Read in this order. Each document has a build gate at the end.
 | 05 | [`05_TESTING.md`](05_TESTING.md) | Unit, integration, invariant, fuzz, and live tests; acceptance matrix | Merging any contract |
 | 06 | [`06_DEPLOYMENT.md`](06_DEPLOYMENT.md) | Address book, deploy order, wiring, funding, verification, runbook | Deploying anything |
 | 07 | [`07_DEMO_AND_EVIDENCE.md`](07_DEMO_AND_EVIDENCE.md) | Demo scenario, latency method, result schema, video shot list | Recording evidence |
-| 08 | [`08_SUBMISSION.md`](08_SUBMISSION.md) | DoraHacks answers, README, JUDGES, social, final checklist | Submitting |
+| 08 | [`08_SUBMISSION.md`](08_SUBMISSION.md) | The DoraHacks submission text, copy-ready | Submitting |
 | 09 | [`09_EXECUTION_PLAN.md`](09_EXECUTION_PLAN.md) | Hour-by-hour plan, gates, cut list, contingencies | Starting work |
 | 10 | [`10_RISK_AND_SECURITY.md`](10_RISK_AND_SECURITY.md) | Threat model, attack table, invariants, known limitations | Reviewing funds flow |
 
