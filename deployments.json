@@ -1,0 +1,43 @@
+{
+  "network": "testnet",
+  "status": "live — Base Sepolia / Unichain Sepolia / Reactive Lasna",
+  "chainIds": { "base": 84532, "lasna": 5318007, "unichain": 1301 },
+  "system": {
+    "baseCallbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+    "uniCallbackProxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+    "reactiveSystem": "0x8888888888888888888888888888888888888888",
+    "cron": "0x0000000000000000000000000000000000fffFfF"
+  },
+  "base": {
+    "weth": "0xa9563eb426368e0618289a2331534ab1c8e805ae",
+    "usdc": "0x1d19bfcbd32792fd7a4dcee05c7cc086c0db93e8",
+    "oracle": "0xc760cdb837e9fb8cc72133dcf22f7ed665340db4",
+    "vault": "0xd54094c2431968e7171dcb4f78015e86dc40f2ce",
+    "market": "0xde2d3175a01c70a7b28c856b64467bf0022eae08",
+    "deploymentBlock": 66980781
+  },
+  "unichain": {
+    "usdc": "0x95c033e817023e2b1c4e6e55f70d488fec39fd24",
+    "auction": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+    "deploymentBlock": 69465691
+  },
+  "reactive": {
+    "coordinator": "0xc6dFd5ad02d877582A4c81840Ab4E944c608021a",
+    "deploymentBlock": 9869702
+  },
+  "actors": {
+    "solver": "0x39077914875D4BA6CBDd1E4FEc43741f7749be3c",
+    "treasury": "0x27A2dD1823D883935c9824fbaC0a018cE8e891E5",
+    "borrower": "0x7F24f4D54bB0b66cC956102Cf38f357A14EbdFD0",
+    "bidders": [
+      "0x65afcb043Db5bDb92424aa92952f9633bf21E808",
+      "0xC964260aF75cE33303a7a7fF89a948daEa7C0f75",
+      "0x81dB3579438e6Be55910C287B5aFb85528612003"
+    ]
+  },
+  "explorers": {
+    "base": "https://sepolia.basescan.org",
+    "unichain": "https://sepolia.uniscan.xyz",
+    "lasna": "https://lasna.reactscan.net"
+  }
+}
