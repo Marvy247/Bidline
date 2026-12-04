@@ -1,0 +1,57 @@
+{
+  "source": "results/latency.csv",
+  "method": "nearest rank over confirmed runs",
+  "n": 13,
+  "clientN": 12,
+  "generatedAt": "2026-12-04T09:08:44Z",
+  "segments": [
+    {
+      "key": "open",
+      "label": "Auction open",
+      "onchain": {
+        "p50Ms": 2000,
+        "p95Ms": 3000
+      },
+      "client": {
+        "p50Ms": 5294,
+        "p95Ms": 10972
+      }
+    },
+    {
+      "key": "settle",
+      "label": "Close \u2192 settled",
+      "onchain": {
+        "p50Ms": 1000,
+        "p95Ms": 2000
+      },
+      "client": {
+        "p50Ms": 8400,
+        "p95Ms": 14028
+      }
+    },
+    {
+      "key": "confirm",
+      "label": "Confirmation",
+      "onchain": {
+        "p50Ms": 2000,
+        "p95Ms": 4000
+      },
+      "client": {
+        "p50Ms": 7,
+        "p95Ms": 6525
+      }
+    },
+    {
+      "key": "coordination",
+      "label": "Coordination total",
+      "onchain": {
+        "p50Ms": 5000,
+        "p95Ms": 8000
+      },
+      "client": {
+        "p50Ms": 14825,
+        "p95Ms": 21718
+      }
+    }
+  ]
+}
