@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# foundry
+out/
+cache/
+broadcast/
+deployments.local.json
+
+# node
+node_modules/
+.next/
+*.tsbuildinfo
+dashboard/node_modules/
+dashboard/.next/
+
+# template internals
+dashboard/.git-template-backup/
+
+# editors / os
+.DS_Store
+.idea/
+.vscode/
+
+# logs
+*.log
+!results/*.log
