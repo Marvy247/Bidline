@@ -1,0 +1,251 @@
+{
+  "runId": "011",
+  "scenario": "success",
+  "mode": "live",
+  "createdAt": "2026-12-03T19:37:57.000Z",
+  "chainIds": {
+    "base": 84532,
+    "unichain": 1301,
+    "lasna": 5318007
+  },
+  "contracts": {
+    "market": "0xde2d3175a01c70a7b28c856b64467bf0022eae08",
+    "oracle": "0xc760cdb837e9fb8cc72133dcf22f7ed665340db4",
+    "weth": "0xa9563eb426368e0618289a2331534ab1c8e805ae",
+    "usdcBase": "0x1d19bfcbd32792fd7a4dcee05c7cc086c0db93e8",
+    "vault": "0xd54094c2431968e7171dcb4f78015e86dc40f2ce",
+    "auction": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+    "usdcUni": "0x95c033e817023e2b1c4e6e55f70d488fec39fd24",
+    "reactive": "0xc6dFd5ad02d877582A4c81840Ab4E944c608021a"
+  },
+  "position": {
+    "id": "16",
+    "borrower": "0x7f24f4d54bb0b66cc956102cf38f357a14ebdfd0",
+    "borrowerRecipient": "0x7f24f4d54bb0b66cc956102cf38f357a14ebdfd0",
+    "collateralAmount": "1000000000000000000",
+    "debtAmount": "2200000000",
+    "priceAtOpen": "3000000000",
+    "collateralValue": "2700000000",
+    "healthFactor": "981818181818181818",
+    "penalty": "110000000",
+    "reserve": "2321608041"
+  },
+  "slash": null,
+  "note": "Live run on the deployed testnet stack. Event and latency timestamps are block timestamps; clientObservedAtMs is the wall clock when the run script first observed the stage. The Lasna react hop uses its block timestamp because the script does not poll Lasna.",
+  "status": "confirmed",
+  "auction": {
+    "id": "0xdea2cbce39e54aafbd711a4da6e0215acc7d8e52ef03266a2b36710703f519f1",
+    "durationSeconds": 60,
+    "deadline": 1796326737,
+    "winner": "0x81db3579438e6be55910c287b5afb85528612003",
+    "winningBid": "2600000000",
+    "solverFee": "13000000",
+    "borrowerSurplus": "277000000",
+    "winnerProfit": "100000000",
+    "bidCount": 3,
+    "bids": [
+      {
+        "bidder": "0x65afcb043db5bdb92424aa92952f9633bf21e808",
+        "amount": "2400000000",
+        "recipient": "0x65afcb043db5bdb92424aa92952f9633bf21e808",
+        "txHash": "0x3dfe028e87b7e7b4c0dbc53760fcd96c5cd3c08f3e161ea66ca51ffde15e19cd",
+        "blockNumber": 69474256,
+        "blockTimestamp": 1796326684
+      },
+      {
+        "bidder": "0xc964260af75ce33303a7a7ff89a948daea7c0f75",
+        "amount": "2500000000",
+        "recipient": "0xc964260af75ce33303a7a7ff89a948daea7c0f75",
+        "txHash": "0x6135aa358b163b92f6e6cf280eaa19d25b2d0f31911086371cadeeeb7cc8012e",
+        "blockNumber": 69474259,
+        "blockTimestamp": 1796326687
+      },
+      {
+        "bidder": "0x81db3579438e6be55910c287b5afb85528612003",
+        "amount": "2600000000",
+        "recipient": "0x81db3579438e6be55910c287b5afb85528612003",
+        "txHash": "0xed57feb343489de4e5e111d1c2fd04f4a310d72697bd75ab6e49e809606de2eb",
+        "blockNumber": 69474262,
+        "blockTimestamp": 1796326690
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "base-unhealthy",
+      "chain": "base",
+      "chainId": 84532,
+      "name": "PositionUnhealthy",
+      "contract": "0xde2d3175a01c70a7b28c856b64467bf0022eae08",
+      "txHash": "0xa3bd3a31dc27eb29333d463cc66acab35ef12f16e274609eb47b7062300d8bc0",
+      "blockNumber": 67024034,
+      "blockTimestamp": 1796326675,
+      "clientObservedAtMs": 1796326675878,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xa3bd3a31dc27eb29333d463cc66acab35ef12f16e274609eb47b7062300d8bc0",
+      "args": {
+        "positionId": "16",
+        "borrower": "0x7f24f4d54bb0b66cc956102cf38f357a14ebdfd0",
+        "debtAmount": "2200000000",
+        "penaltyAmount": "110000000",
+        "collateralAmount": "1000000000000000000",
+        "collateralValue": "2700000000"
+      }
+    },
+    {
+      "id": "lasna-react",
+      "chain": "lasna",
+      "chainId": 5318007,
+      "name": "CallbackRequested",
+      "contract": "0xc6dFd5ad02d877582A4c81840Ab4E944c608021a",
+      "txHash": "0x2f57cedcde286af922d31ef43232b0e0fe68f314cbbe8a6f3c0058997def526f",
+      "blockNumber": 9877678,
+      "blockTimestamp": 1796326674,
+      "clientObservedAtMs": 1796326674000,
+      "explorerUrl": "https://lasna.reactscan.net/tx/0x2f57cedcde286af922d31ef43232b0e0fe68f314cbbe8a6f3c0058997def526f",
+      "args": {
+        "auctionId": "0xdea2cbce39e54aafbd711a4da6e0215acc7d8e52ef03266a2b36710703f519f1",
+        "kind": "open",
+        "destinationChainId": "1301"
+      }
+    },
+    {
+      "id": "uni-open",
+      "chain": "unichain",
+      "chainId": 1301,
+      "name": "AuctionOpened",
+      "contract": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+      "txHash": "0x5d81300dd449e2ffe909056960727a4653816decbc07de508c850e3e1e965cb7",
+      "blockNumber": 69474249,
+      "blockTimestamp": 1796326677,
+      "clientObservedAtMs": 1796326681019,
+      "explorerUrl": "https://sepolia.uniscan.xyz/tx/0x5d81300dd449e2ffe909056960727a4653816decbc07de508c850e3e1e965cb7",
+      "args": {
+        "reservePrice": "2321608041",
+        "deadline": "1796326737",
+        "solver": "0x39077914875D4BA6CBDd1E4FEc43741f7749be3c"
+      }
+    },
+    {
+      "id": "uni-bid-1",
+      "chain": "unichain",
+      "chainId": 1301,
+      "name": "BidPlaced",
+      "contract": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+      "txHash": "0x3dfe028e87b7e7b4c0dbc53760fcd96c5cd3c08f3e161ea66ca51ffde15e19cd",
+      "blockNumber": 69474256,
+      "blockTimestamp": 1796326684,
+      "clientObservedAtMs": 1796326684270,
+      "explorerUrl": "https://sepolia.uniscan.xyz/tx/0x3dfe028e87b7e7b4c0dbc53760fcd96c5cd3c08f3e161ea66ca51ffde15e19cd",
+      "args": {
+        "bidder": "0x65afcb043db5bdb92424aa92952f9633bf21e808",
+        "amount": "2400000000"
+      }
+    },
+    {
+      "id": "uni-bid-2",
+      "chain": "unichain",
+      "chainId": 1301,
+      "name": "BidPlaced",
+      "contract": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+      "txHash": "0x6135aa358b163b92f6e6cf280eaa19d25b2d0f31911086371cadeeeb7cc8012e",
+      "blockNumber": 69474259,
+      "blockTimestamp": 1796326687,
+      "clientObservedAtMs": 1796326687387,
+      "explorerUrl": "https://sepolia.uniscan.xyz/tx/0x6135aa358b163b92f6e6cf280eaa19d25b2d0f31911086371cadeeeb7cc8012e",
+      "args": {
+        "bidder": "0xc964260af75ce33303a7a7ff89a948daea7c0f75",
+        "amount": "2500000000"
+      }
+    },
+    {
+      "id": "uni-bid-3",
+      "chain": "unichain",
+      "chainId": 1301,
+      "name": "BidPlaced",
+      "contract": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+      "txHash": "0xed57feb343489de4e5e111d1c2fd04f4a310d72697bd75ab6e49e809606de2eb",
+      "blockNumber": 69474262,
+      "blockTimestamp": 1796326690,
+      "clientObservedAtMs": 1796326690054,
+      "explorerUrl": "https://sepolia.uniscan.xyz/tx/0xed57feb343489de4e5e111d1c2fd04f4a310d72697bd75ab6e49e809606de2eb",
+      "args": {
+        "bidder": "0x81db3579438e6be55910c287b5afb85528612003",
+        "amount": "2600000000"
+      }
+    },
+    {
+      "id": "uni-settled",
+      "chain": "unichain",
+      "chainId": 1301,
+      "name": "AuctionSettled",
+      "contract": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+      "txHash": "0xc11a10d5bcec03e834cd16f50f74f96733aad802ff306326a4381732246eb6e5",
+      "blockNumber": 69474315,
+      "blockTimestamp": 1796326743,
+      "clientObservedAtMs": 1796326742480,
+      "explorerUrl": "https://sepolia.uniscan.xyz/tx/0xc11a10d5bcec03e834cd16f50f74f96733aad802ff306326a4381732246eb6e5",
+      "args": {
+        "winner": "0x81db3579438e6be55910c287b5afb85528612003",
+        "amount": "2600000000",
+        "solverFee": "13000000",
+        "borrowerSurplus": "277000000"
+      }
+    },
+    {
+      "id": "base-settled",
+      "chain": "base",
+      "chainId": 84532,
+      "name": "PositionSettled",
+      "contract": "0xde2d3175a01c70a7b28c856b64467bf0022eae08",
+      "txHash": "0xe4711c5e0cd30e1b62d8c0b3b5432cb3b9caebfec8cb9d2c51e65e433021f250",
+      "blockNumber": 67024380,
+      "blockTimestamp": 1796326744,
+      "clientObservedAtMs": 1796326747505,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xe4711c5e0cd30e1b62d8c0b3b5432cb3b9caebfec8cb9d2c51e65e433021f250",
+      "args": {
+        "positionId": "16",
+        "winner": "0x81db3579438e6be55910c287b5afb85528612003",
+        "bidAmount": "2600000000",
+        "repaidAmount": "2310000000",
+        "solverFee": "13000000",
+        "borrowerSurplus": "277000000"
+      }
+    },
+    {
+      "id": "uni-confirmed",
+      "chain": "unichain",
+      "chainId": 1301,
+      "name": "SettlementConfirmed",
+      "contract": "0xea3582ec1b7f43daf91d4850bb33d56b50edc25e",
+      "txHash": "0xe535ae6237d6dcbdcee9898fbda3266e80524b7173a6f8be426c1d97fa9b85e8",
+      "blockNumber": 69474318,
+      "blockTimestamp": 1796326746,
+      "clientObservedAtMs": 1796326754030,
+      "explorerUrl": "https://sepolia.uniscan.xyz/tx/0xe535ae6237d6dcbdcee9898fbda3266e80524b7173a6f8be426c1d97fa9b85e8",
+      "args": {
+        "solverPayment": "2323000000",
+        "borrowerSurplus": "277000000"
+      }
+    }
+  ],
+  "latencies": {
+    "openMs": 2000,
+    "settleMs": 1000,
+    "confirmMs": 2000,
+    "coordinationMs": 5000,
+    "auctionDurationMs": 66000,
+    "clientOpenMs": 5141,
+    "clientSettleMs": 5025,
+    "clientConfirmMs": 6525,
+    "clientCoordinationMs": 16691
+  },
+  "valueSplit": {
+    "collateralValue": "2700000000",
+    "debt": "2200000000",
+    "penalty": "110000000",
+    "solverFee": "13000000",
+    "borrowerSurplus": "277000000",
+    "winnerProfit": "100000000"
+  },
+  "fallback": null
+}

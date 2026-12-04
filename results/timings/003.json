@@ -1,0 +1,26 @@
+{
+  "runId": "003",
+  "scenario": "slash",
+  "positionId": "20",
+  "auctionId": "11475564847974329491715287214351351288526197198663560877006150698050104046759",
+  "priceAtOpen": "3000000000",
+  "fromBlock": {
+    "base": 67219200,
+    "unichain": 69510082,
+    "lasna": 9910109
+  },
+  "span": {
+    "base": 4000,
+    "unichain": 4000,
+    "lasna": 4000
+  },
+  "clientMs": {
+    "t0": null,
+    "t2": null,
+    "t3": null,
+    "t4": null,
+    "t5": null,
+    "t6": null,
+    "bids": []
+  }
+}

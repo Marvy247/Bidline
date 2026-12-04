@@ -1,0 +1,18 @@
+{
+  "runId": "016",
+  "scenario": "success",
+  "positionId": "26",
+  "auctionId": "10575214944254561915808332096570387401019221069203874239083808641168037746382",
+  "priceAtOpen": "3000000000",
+  "fromBlock": {
+    "base": 67257000,
+    "unichain": 69519500,
+    "lasna": 9918500
+  },
+  "note": "Live bid placed from the dashboard panel; client timings not captured because the run script exited on the anti-snipe deadline extension, so every value is derived from block timestamps only.",
+  "span": {
+    "base": 3500,
+    "unichain": 2500,
+    "lasna": 3000
+  }
+}
