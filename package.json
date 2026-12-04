@@ -10,6 +10,7 @@
     "test:ci": "FOUNDRY_PROFILE=ci forge test",
     "fmt": "forge fmt",
     "demo:local": "bash scripts/demo-local.sh",
+    "demo:video": "bash scripts/demo-video.sh",
     "deploy:reactive": "forge script script/DeployReactive.s.sol:DeployReactive --rpc-url $LASNA_RPC_URL --broadcast --private-key $DEPLOYER_PRIVATE_KEY",
     "deploy:base": "forge script script/DeployBase.s.sol:DeployBase --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast --private-key $DEPLOYER_PRIVATE_KEY",
     "deploy:auction": "forge script script/DeployAuction.s.sol:DeployAuction --rpc-url $UNICHAIN_SEPOLIA_RPC_URL --broadcast --private-key $DEPLOYER_PRIVATE_KEY",
